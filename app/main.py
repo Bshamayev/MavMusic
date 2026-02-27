@@ -120,7 +120,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.set_page_config(
-    page_title="MavTunes",
+    page_title="MavMusic",
     page_icon="🎵",
     layout="wide"
 )
@@ -134,7 +134,7 @@ st.markdown("""
     margin: 0; 
     line-height: 1.1;
 ">
-🎵 MavTunes
+🎵 MavMusic
 </h1>
 """, unsafe_allow_html=True)
 st.caption("Find the perfect vibe for your event.")
@@ -280,7 +280,7 @@ if submitted:
             <div class="song-card">
                 <div class="song-title">{row['track_name']}</div>
                 <div class="song-artist">{row['track_artist']}</div>
-                <a class="spotify-link" href="{row['track_href']}" target="_blank">
+                <a class="spotify-link" href="{row['uri']}" target="_blank">
                     ▶ Listen on Spotify
                 </a>
                 {score_html}
